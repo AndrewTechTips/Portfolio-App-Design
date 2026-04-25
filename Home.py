@@ -40,3 +40,4 @@ with col4:
         st.write(row["description"])
         st.image("assets/" + row["image"])
         st.write(f"[Source Code]({row['url']})")
+    
