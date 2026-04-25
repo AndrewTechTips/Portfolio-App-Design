@@ -1,4 +1,5 @@
 import smtplib, ssl
+import os
 
 
 def send_email(message):
@@ -6,7 +7,7 @@ def send_email(message):
     port = 465
 
     username = "andrei.deutschland2000@gmail.com"
-    password = "llvcofdbuiwgmdwr"
+    password = os.getenv("PASSWORD")
 
     receiver = "andrei.deutschland2000@gmail.com"
 
