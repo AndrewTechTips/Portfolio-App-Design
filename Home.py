@@ -26,9 +26,10 @@ st.write(content2)
 col3, empty_col, col4 = st.columns([1.5, 0.5, 1.5])
 
 df = pandas.read_csv("data.csv", sep=";")
+middle = len(df) // 2
 
 with col3:
-    for index, row in df[:10].iterrows():
+    for index, row in df[:middle].iterrows():
         st.header(row["title"])
         st.write(row["description"])
         st.image("assets/" + row["image"])
@@ -36,7 +37,7 @@ with col3:
 
 
 with col4:
-    for index, row in df[10:].iterrows():
+    for index, row in df[middle:].iterrows():
         st.header(row["title"])
         st.write(row["description"])
         st.image("assets/" + row["image"])
