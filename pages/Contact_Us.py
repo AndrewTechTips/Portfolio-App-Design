@@ -18,5 +18,11 @@ From: {user_email}
     button = st.form_submit_button("Submit")
 
     if button:
-        send_email(message)
-        st.info("Your email was sent successfully")
+        if user_email and raw_message:
+            try:
+                send_email(message)
+                st.success("Your email was sent successfully!")
+            except Exception:
+                st.error("Something went wrong. Please try again later.")
+        else:
+            st.warning("Please enter your email and message before submitting.")
