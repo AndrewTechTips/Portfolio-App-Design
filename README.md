@@ -15,7 +15,7 @@
   </p>
 
   <h3>
-    <a href="#">🔗 OPEN PORTFOLIO</a>
+    <a href="https://andrew-portfolio.streamlit.app/">🔗 OPEN PORTFOLIO</a>
   </h3>
 
 </div>
