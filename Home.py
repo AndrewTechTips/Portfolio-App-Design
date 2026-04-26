@@ -9,16 +9,17 @@ with col1:
     st.image("assets/photo.png")
 
 with col2:
-    st.title("Ardit Sulce")
+    st.title("Condrea Andrei")
     content = """
-    Hi, I am Ardit! I am a Python programmer, teacher, and founder of PythonHow. I graduated in 2013 with a Master of Science in Geospatial Technologies from the University of Muenster in Germany
-    with a focus on using Python for remote sensing. I have worked with companies from various countries, such as the Center for Conservation Geography, to map and understand Australian ecosystems, 
-    image processing with the Swiss in-Terra, and performing data mining to gain business insights with the Australian Rapid Intelligence.
+    Hi, I'm Condrea Andrei! I am a passionate Computer Science and Mathematics student at Ovidius University of Constanta, Romania. 
+    With a solid foundation in both backend development (Java, C) and web technologies (JavaScript, HTML), I enjoy bridging the gap between robust logic and interactive user experiences. 
+    
+    Lately, my focus has shifted heavily towards Python. I absolutely love its versatility and I am eager to build my career around it. Whether I'm on the sports field or writing code, my mindset remains the same: I thrive on tackling new challenges, adapting quickly to emerging technologies, and constantly pushing my own boundaries to learn something new.
     """
     st.info(content)
 
 content2 = """
-Below you can find some of the apps I have built in Python. Feel free to contact me!
+Below you can find some of the projects I've been working on. Feel free to explore my code and reach out if you'd like to collaborate!
 """
 st.write(content2)
 
@@ -40,4 +41,3 @@ with col4:
         st.write(row["description"])
         st.image("assets/" + row["image"])
         st.write(f"[Source Code]({row['url']})")
-    
